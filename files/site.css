@@ -1,0 +1,59 @@
+@font-face { font-family: Tidewater; src: url("tidewater_bold.ttf"); font-weight: 700; font-display: swap; }
+:root { --cream: #fbf1de; --card: #fffaf0; --ink: #3b3340; --teal: #2f6f73; --deep: #265b5f; --sand: #f2ddb4; --coral: #b8452d; --mark: #ffcf7a; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--cream); color: var(--ink); font: 1.0625rem/1.6 ui-rounded, "SF Pro Rounded", system-ui, sans-serif; }
+h1, h2, h3, nav, .foot { font-family: Tidewater, ui-rounded, system-ui, sans-serif; font-weight: 700; }
+a { color: var(--deep); text-underline-offset: 0.18em; }
+a:focus-visible { outline: 3px solid var(--coral); outline-offset: 3px; border-radius: 4px; }
+header { background: var(--teal); color: #fff; overflow: hidden; border-bottom: 10px solid var(--sand); }
+.top { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 0; display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; }
+.names { padding-bottom: 1.75rem; min-width: 0; }
+.logo { display: block; width: min(22rem, 100%); height: auto; }
+h1 { font-size: clamp(1.5rem, 5vw, 2.1rem); line-height: 1.2; margin: 1.1rem 0 0.9rem; text-wrap: balance; }
+nav { display: flex; flex-wrap: wrap; gap: 0.5rem 1.4rem; }
+nav a { color: #fff; padding: 0.35rem 0; }
+nav a[aria-current] { text-decoration: none; border-bottom: 3px solid var(--mark); }
+.crab { width: clamp(7rem, 25vw, 12rem); height: auto; flex: none; display: block; margin-bottom: -1.2rem; }
+main { max-width: 46rem; margin: 0 auto; padding: 2rem 1.25rem 3rem; }
+.first { font-size: 1.2rem; }
+h2 { font-size: 1.5rem; line-height: 1.25; color: var(--deep); margin: 2.6rem 0 0.6rem; scroll-margin-top: 1rem; }
+h3 { font-size: 1.12rem; line-height: 1.35; margin: 1.6rem 0 0.2rem; }
+p { margin: 0 0 0.9rem; max-width: 40rem; }
+.write { background: var(--card); border: 2px solid var(--sand); border-radius: 14px; padding: 1.1rem 1.25rem 0.3rem; }
+mark { background: var(--mark); color: var(--ink); padding: 0.05em 0.35em; border-radius: 5px; font-weight: 600; }
+.jump { display: flex; flex-wrap: wrap; gap: 0.3rem 1.3rem; list-style: none; margin: 1.6rem 0 0; padding: 0; }
+.jump a { display: inline-block; padding: 0.4rem 0; }
+footer { background: var(--sand); }
+.foot { max-width: 46rem; margin: 0 auto; padding: 1.4rem 1.25rem 2rem; font-size: 0.95rem; }
+.foot p { margin: 0 0 0.3rem; }
+.small { font: 0.85rem/1.5 ui-rounded, system-ui, sans-serif; }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+/* home */
+.wide { max-width: 60rem; margin-left: auto; margin-right: auto; }
+.hero { position: relative; border: 0; background: #7d5a76; }
+.view { display: block; width: 100%; height: clamp(26rem, 78vh, 46rem); object-fit: cover; object-position: 48% 60%; }
+.over { position: absolute; inset: 0 0 auto; padding: clamp(1.5rem, 4vw, 3rem); }
+.over h1 { margin: 0; }
+.over .logo { width: min(38rem, 100%); }
+.over::before { content: ""; position: absolute; inset: 0 0 -4rem; background: linear-gradient(rgb(59 40 72 / 0.62), rgb(59 40 72 / 0)); }
+.over h1 { position: relative; }
+.band { background: var(--teal); color: #fff; border-bottom: 10px solid var(--sand); padding: 2.2rem 1.25rem 2rem; }
+.band p { max-width: none; }
+.say { font: 700 clamp(1.5rem, 4vw, 2.3rem)/1.25 Tidewater, ui-rounded, system-ui, sans-serif; text-wrap: balance; }
+.get { display: inline-block; font: 700 1.15rem/1.3 Tidewater, ui-rounded, system-ui, sans-serif; background: var(--mark); color: var(--ink); padding: 0.7rem 1.2rem; border-radius: 12px; text-decoration: none; margin: 0.4rem 0 1rem; }
+.on { margin: 0; }
+.home main p, .home main li { max-width: 42rem; }
+.home main ul { padding-left: 1.2rem; }
+.home main li { margin-bottom: 0.45rem; }
+figure { margin: 1.4rem 0; }
+figure img { display: block; width: 100%; height: auto; border-radius: 14px; background: var(--sand); }
+figcaption { font: 700 1.05rem/1.35 Tidewater, ui-rounded, system-ui, sans-serif; margin-top: 0.6rem; }
+figcaption small { display: block; font: 0.85rem/1.4 ui-rounded, system-ui, sans-serif; }
+.two { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(20rem, 100%), 1fr)); gap: 0 1.5rem; }
+.end { display: flex; align-items: flex-end; justify-content: space-between; gap: 1rem; margin-top: 3rem; }
+.end p { font: 700 1.25rem/1.35 Tidewater, ui-rounded, system-ui, sans-serif; }
+.end img { width: 8rem; height: auto; margin-bottom: -3rem; }
+.foot nav { margin-bottom: 1rem; }
+.foot nav a { color: var(--ink); }
+.foot nav a[aria-current] { text-decoration: none; }
