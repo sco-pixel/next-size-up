@@ -2,6 +2,7 @@
 
 The website of a cosy game for iPhone, iPad and Mac: <https://sco-pixel.github.io/next-size-up/>
 
+- [Updates](https://sco-pixel.github.io/next-size-up/updates/)
 - [Help](https://sco-pixel.github.io/next-size-up/help/)
 - [Privacy policy](https://sco-pixel.github.io/next-size-up/privacy/)
 
