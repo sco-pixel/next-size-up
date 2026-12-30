@@ -103,7 +103,9 @@ dd { margin: 0.15rem 0 0; }
 .people li { display: flex; gap: 1rem; padding: 1.1rem; }
 .people img { flex: none; width: 7rem; height: 7rem; border-radius: 18%; background: #fae5bb; }
 .people img.sea { background: #a9d3d0; }
-.people h2, .homes h2 { font-size: 1.25rem; margin: 0; }
+.people img.dusk { background: #39466b; }
+.people h2, .people h3, .homes h2 { font-size: 1.25rem; margin: 0; }
+.people h3 { color: var(--deep); }
 .people p, .homes p { margin: 0 0 0.5rem; }
 .guide .tag { font-size: 0.9rem; font-weight: 600; color: var(--coral); }
 .want { font-size: 0.95rem; }
@@ -117,4 +119,9 @@ dd { margin: 0.15rem 0 0; }
 .steps { padding: 0; list-style: none; counter-reset: s; max-width: 42rem; }
 .steps li { counter-increment: s; position: relative; padding: 0 0 1rem 3.2rem; }
 .steps li::before { content: counter(s); position: absolute; left: 0; top: 0.1rem; width: 2.2rem; height: 2.2rem; border-radius: 50%; background: var(--mark); display: grid; place-items: center; font: 700 1.1rem/1 Tidewater, ui-rounded, system-ui, sans-serif; }
-@media (max-width: 600px) { .homes li:nth-child(-n+4) img { aspect-ratio: 1.8; object-fit: cover; object-position: 50% 100%; } }
+@media (max-width: 600px) {
+  .guide .jump li:last-child:nth-child(odd) { grid-column: 1 / -1; } .homes li:nth-child(-n+4) img { aspect-ratio: 1.8; object-fit: cover; object-position: 50% 100%; } }
+@media (min-width: 48rem) {
+  .doors li:last-child:nth-child(odd) { grid-column: 1 / -1; }
+  .doors li:last-child:nth-child(odd) img { aspect-ratio: 3.17; }
+}
